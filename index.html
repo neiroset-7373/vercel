@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Wintozo Messenger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-neon">
+    <div id="app">
+        <div id="auth-box" class="window">
+            <h1 class="glow-text">WINTOZO</h1>
+            <input type="text" id="user-in" placeholder="Никнейм">
+            <input type="password" id="pass-in" placeholder="Пароль">
+            <select id="emoji-in">
+                <option value="😎 ">😎  Крутой</option>
+                <option value="🐱 ">🐱  Кот</option>
+                <option value="🔥 ">🔥  Огонь</option>
+            </select>
+            <button class="btn-main" onclick="app.login()">ВОЙТИ / РЕГИСТРАЦИЯ</button>
+        </div>
+
+        <div id="main-ui" class="hidden">
+            <div class="sidebar">
+                <div id="user-profile"></div>
+                <div class="channels">
+                    <button onclick="app.setChannel('spidi_chat')"># Spidi Chat</button>
+                    <button onclick="app.setChannel('wintozo_official')"># Official</button>
+                </div>
+                <div id="admin-panel" class="hidden">
+                    <p>👑  АДМИН-РЕЖИМ: ВКЛ</p>
+                </div>
+            </div>
+            <div class="chat-area">
+                <div id="chat-msgs"></div>
+                <div class="input-row">
+                    <input type="text" id="msg-input" placeholder="Введите сообщение...">
+                    <button onclick="app.send()">➡</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="client.js"></script>
+</body>
+</html>
+13:10
+
+
+
+
+

@@ -1,0 +1,29 @@
+:root {
+    --neon: #8a2be2;
+    --cyan: #00d2ff;
+}
+body { background: #000; margin: 0; font-family: sans-serif; color: #fff; }
+.hidden { display: none !important; }
+
+.window {
+    background: #111; border: 2px solid var(--neon);
+    padding: 40px; border-radius: 20px; box-shadow: 0 0 30px var(--neon);
+    text-align: center; width: 350px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+}
+
+.btn-main {
+    width: 100%; padding: 15px; margin-top: 10px;
+    background: linear-gradient(90deg, var(--neon), var(--cyan));
+    border: none; border-radius: 10px; color: #fff; font-weight: bold; cursor: pointer;
+}
+
+input, select {
+    width: 100%; padding: 12px; margin: 8px 0;
+    background: #222; border: 1px solid var(--cyan); border-radius: 8px; color: #fff;
+}
+
+#main-ui { display: flex; height: 100vh; }
+.sidebar { width: 250px; background: #0a0a0a; border-right: 1px solid #333; padding: 20px; }
+.chat-area { flex: 1; display: flex; flex-direction: column; background: #0f0f0f; }
+#chat-msgs { flex: 1; padding: 20px; overflow-y: auto; }
+.input-row { display: flex; padding: 20px; background: #111; }
